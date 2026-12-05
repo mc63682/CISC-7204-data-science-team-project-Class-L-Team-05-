@@ -48,7 +48,7 @@ These are publicly released official statistics used for academic analysis. No p
 ## Instructions for Running the Analysis
 
 ```bash
-1. Unzip the project archive (cisc7204-Class_L-Team_05-FinalProjectArchive), and open a terminal in the folder that contains `run_all.py`.
+1. Unzip the project archive or clone the repository, and open a terminal in the folder that contains `run_all.py`.
 2. Create and activate a virtual environment: `python -m venv .venv`, then `.venv\Scripts\Activate.ps1` on Windows or `source .venv/bin/activate` elsewhere.
 3. Install the dependencies: `python -m pip install -r requirements.txt`.
 4. Start JupyterLab: `python -m jupyter lab`.

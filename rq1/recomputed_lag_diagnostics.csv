@@ -1,0 +1,7 @@
+stage,lag,mode,n,r
+preprimary,3,levels,13,0.8247018027939853
+preprimary,3,annual_changes,12,0.7684700192452989
+primary,6,levels,10,0.46636553084346277
+primary,6,annual_changes,9,0.6376394489877706
+secondary,12,levels,4,0.8331285432848283
+secondary,12,annual_changes,3,0.772987408496814

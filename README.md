@@ -48,15 +48,9 @@ These are publicly released official statistics used for academic analysis. No p
 ## Instructions for Running the Analysis
 
 ```bash
-# 1. Clone the repository
-
-# 2. Create and activate a virtual environment (optional but recommended)
-python -m venv venv
-source venv/bin/activate        # Windows: venv\Scripts\activate
-
-# 3. Install dependencies
-pip install -r requirements.txt
-
-# 4. Run the notebook
-jupyter notebook
-# open the analysis notebook and run all cells top to bottom
+1. Unzip the project archive (cisc7204-Class_L-Team_05-FinalProjectArchive), and open a terminal in the folder that contains `run_all.py`.
+2. Create and activate a virtual environment: `python -m venv .venv`, then `.venv\Scripts\Activate.ps1` on Windows or `source .venv/bin/activate` elsewhere.
+3. Install the dependencies: `python -m pip install -r requirements.txt`.
+4. Start JupyterLab: `python -m jupyter lab`.
+5. Open `CISC7204-Team05-Integrated.ipynb`, choose the environment, and run Restart Kernel and Run All Cells. The source files are in `data/raw/`.
+6. Confirm that P1–P4 have been written to `pilot_figures/`, and that `rq1/`, `rq2/` and `rq3/outputs/` have been rewritten.

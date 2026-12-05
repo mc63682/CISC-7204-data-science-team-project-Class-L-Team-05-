@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+matplotlib
+openpyxl
+statsmodels
+jupyterlab
+nbformat
+nbclient
+ipykernel
+python-docx
